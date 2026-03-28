@@ -1,5 +1,7 @@
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
+const dotenvWebpack = require('dotenv-webpack');
+
 
 module.exports = {
   mode: 'development',
@@ -12,6 +14,9 @@ module.exports = {
   plugins: [
     new HtmlWebpackPlugin({
       template: './src/index.html',
+    }),
+    new dotenvWebpack({
+      
     }),
   ],
   module: {

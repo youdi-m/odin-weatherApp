@@ -3,20 +3,33 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Document</title>
+	<title>Weather App</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <script defer src="main.js"></script></head>
 <body>
-	<img src="#">
-	<script>
-		const img = document.querySelector('img')
-		fetch('https://api.giphy.com/v1/gifs/translate?api_key=KcIRpQ8uaFGmpOiiYp2Dajw7KRzXpiRL&s=cats')
-		.then(function(response) {
-			return response.json();
-		})
-		.then(function(response) {
-			img.src = response.data.images.original.url
-		});
-		
-	</script>
+	<div class="mainContainer">
+		<div class="weatherContainer">
+			<div class="weatherLeft">
+				<div><input id="location" value="Windsor, ON" placeholder="location"></div>
+				<div id="temperatureContainer">
+					<div id="temperature"></div>
+					<div id="feelsLike"></div>
+				</div>
+				<div id="humidity">humidity</div>
+				<div id="windSpeed">windspeed</div>
+				<div id="description">description</div>
+
+			</div>
+			<div class="weatherRight">
+				<div id="icon">icon</div>
+				<div id="condition">condition</div>
+				<div id="sunRise">sunrise</div>
+				<div id="sunSet">sunset</div>
+			</div>
+		</div>
+	</div>
 </body>
 </html>

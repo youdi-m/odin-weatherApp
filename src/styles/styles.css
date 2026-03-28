@@ -3,6 +3,7 @@ body {
 	width: 100vw;
 	height: 100vh;
 
+	font-family: "Roboto", sans-serif;
 	color: #B0E4CC;
 }
 
@@ -23,6 +24,7 @@ body {
 	width: 50%;
 	height: 50%;
 
+	padding: 10px;
 	border-radius: 7px;
 	background-color: #285A48;
 }
@@ -32,10 +34,10 @@ body {
 	flex-direction: column;
 
 	width: 50%;
-	height: 10%;
+	height: 100%;
 
 }
 
-.weatherRight {
-	
+.weatherRight > div {
+	float:	right;
 }
